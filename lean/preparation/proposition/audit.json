@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Length four is the first permitted order and has one qualifying permutation. The two smaller zero cases are excluded.",
+      "clause": "positive-count",
+      "conclusion": "At every allowed length the number of qualifying permutations is strictly positive, recovering the exact conjecture.",
+      "definitions": "Positive cardinality of the finite permutation subtype means that at least one permutation satisfies both tests.",
+      "dependencies": "The count wrapper is applied to a finite type. Each square root appears under an existential within the subtype predicate.",
+      "hypotheses": "The positive count uses the fixed last symbol and a perfect square sum of every directed circular adjacency.",
+      "nonvacuity": "The order-four witness is 2, 1, 3, 4 and its directed cyclic sum is one hundred, so the first imposed condition is realizable.",
+      "quantifiers": "The statement universally quantifies natural m, restricting it by three at most m and thus length at least four.",
+      "scope_and_credit": "The conjecture is Zhi-Wei Sun's comment in line four and also appears in the corresponding MathOverflow question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "269fcfa84911daa1e8eec47b278d50d8e581e5cde5928da9e48634ea5b19ab32",
+  "repository": "lean4human/L4H-20270101-141926-6D62-SunSquareCyclicPowerPositivity",
+  "reviewer_operation": "site-review-H-VbZvKkIaum7NIXps7kZnyz1gTtYN8OroRthPOlcZw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The exact Lean target uses the full directed cyclic adjacency sum on all symbols, includes the wraparound summand and fixes the maximum entry at the last position. Line four asks for a positive count for every integer order greater than three. In Lean the length is m plus one and the hypothesis is three at most m. A positive cardinality in this finite permutation type is exactly the existence of a qualifying permutation. The fixed source and the same-author MathOverflow formulation agree. The finite checks through order thirteen give no conclusion at larger orders. See https://mathoverflow.net/questions/389037/is-there-a-permutation-tau-in-s-n-with-tau1-tau2-cdots-taun-1.",
+  "source_digest": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
+  "target_id": "proposition"
+}
