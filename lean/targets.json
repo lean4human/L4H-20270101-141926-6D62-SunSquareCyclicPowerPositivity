@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376",
-      "source": {
-        "revision": "0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
-        "path": "README.md",
-        "sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A342965, revision thirty three, lines three and four, defining condition and positivity conjecture.",
-        "prior_credit": "Zhi-Wei Sun defined the sequence and posed the conjecture in 2021. Jinyuan Wang contributed the PARI program and the values at lengths eleven through thirteen."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.\n\nIs $a(n)>0$ for every integer $n>3$?",
@@ -35,7 +23,43 @@
           "title": "排列的循环幂和能否总是取到平方数",
           "value": "对每个不小于四的长度构造循环幂和为平方数的排列，或给出不存在此排列的长度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first required length is four, where the fixed source supplies a witness.",
+        "correspondence": {
+          "conclusion": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.\n\nIs $a(n)>0$ for every integer $n>3$?",
+          "correspondence": "Lean uses zero-based positions and adds one to each label, uses cyclic successor, and takes the cardinality of the finite subtype.",
+          "definitions": "The finite subtype consists of permutations fixing the last position that have a square directed sum.",
+          "hypotheses": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.",
+          "reviewer": "site-review-H-VbZvKkIaum7NIXps7kZnyz1gTtYN8OroRthPOlcZw",
+          "scope": "Every length at least four.",
+          "source_statement": "Conjecture: a(n) > 0 for all n > 3."
+        },
+        "dependencies": "Uses cyclic addition on finite indices, permutations, finite natural cardinality, and natural exponentiation.",
+        "domains": "The size of the permutation is the Lean parameter plus one. Labels and square roots are nonnegative integers, with labels starting at one.",
+        "evidence": {
+          "audit_sha256": "c9834ad791b5b9483341e7d624c06159c78a75b74a244aca63d98b5f5dff40f8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "269fcfa84911daa1e8eec47b278d50d8e581e5cde5928da9e48634ea5b19ab32"
+        },
+        "nonvacuity": "The length-four permutation two, one, three, four has sum one hundred.",
+        "preparer": "site-publication-0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+        "reviewer": "site-review-H-VbZvKkIaum7NIXps7kZnyz1gTtYN8OroRthPOlcZw",
+        "source_sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
+        "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A342965, revision thirty three, lines three and four, defining condition and positivity conjecture.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun defined the sequence and posed the conjecture in 2021. Jinyuan Wang contributed the PARI program and the values at lengths eleven through thirteen.",
+        "revision": "0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+        "sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a"
+      },
+      "state": "ready",
+      "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376"
     }
   }
 }

@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Conjecture: a(n) > 0 for all n > 3.",
+      "id": "positive-count",
+      "lean_fragment": "∀ m : ℕ, 3 ≤ m → 0 < cyclicSquareCount m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+  "reading": {
+    "en": {
+      "contribution": "The hypothesis covers every length from four onward. The parity of the sum splits the question into even-square and odd-square cases. Finite certificates and modular solvability do not establish an integer-square witness at every length.",
+      "credit": "Zhi-Wei Sun defined the sequence and posed the conjecture in 2021. Jinyuan Wang contributed the PARI program and the values at lengths eleven through thirteen.",
+      "motivation": "Find a square-sum permutation at every length from four onward, or give a length at which none exists.",
+      "statement": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.\n\nIs $a(n)>0$ for every integer $n>3$?",
+      "title": "Square cyclic power sums of permutations"
+    },
+    "zh": {
+      "contribution": "对每个不小于四的长度构造循环幂和为平方数的排列，或给出不存在此排列的长度。",
+      "credit": "孙智伟于二〇二一年定义该数列并提出猜想。Jinyuan Wang 提供了 PARI 程序以及长度十一至十三的计数。",
+      "motivation": "对每个不小于四的长度构造循环幂和为平方数的排列，或给出不存在此排列的长度。",
+      "statement": "对每个整数 $n\\ge 2$，考虑集合 $\\{1,\\ldots,n\\}$ 中满足 $\\tau(n)=n$ 的排列 $\\tau$。令 $\\tau(n+1)=\\tau(1)$，记 $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$。以 $a(n)$ 表示使 $S(\\tau)$ 成为完全平方数的排列个数。不同的有序排列分别计数。\n\n对每个整数 $n>3$，是否都有 $a(n)>0$？",
+      "title": "排列的循环幂和能否总是取到平方数"
+    }
+  },
+  "repository": "lean4human/L4H-20270101-141926-6D62-SunSquareCyclicPowerPositivity",
+  "review_scope": {
+    "boundary_cases": "The first required length is four, where the fixed source supplies a witness.",
+    "correspondence": {
+      "conclusion": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.\n\nIs $a(n)>0$ for every integer $n>3$?",
+      "correspondence": "Lean uses zero-based positions and adds one to each label, uses cyclic successor, and takes the cardinality of the finite subtype.",
+      "definitions": "The finite subtype consists of permutations fixing the last position that have a square directed sum.",
+      "hypotheses": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.",
+      "reviewer": "site-review-H-VbZvKkIaum7NIXps7kZnyz1gTtYN8OroRthPOlcZw",
+      "scope": "Every length at least four.",
+      "source_statement": "Conjecture: a(n) > 0 for all n > 3."
+    },
+    "dependencies": "Uses cyclic addition on finite indices, permutations, finite natural cardinality, and natural exponentiation.",
+    "domains": "The size of the permutation is the Lean parameter plus one. Labels and square roots are nonnegative integers, with labels starting at one.",
+    "nonvacuity": "The length-four permutation two, one, three, four has sum one hundred.",
+    "preparer": "site-publication-0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+    "reviewer": "site-review-H-VbZvKkIaum7NIXps7kZnyz1gTtYN8OroRthPOlcZw",
+    "source_sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
+    "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A342965, revision thirty three, lines three and four, defining condition and positivity conjecture.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun defined the sequence and posed the conjecture in 2021. Jinyuan Wang contributed the PARI program and the values at lengths eleven through thirteen.",
+    "revision": "0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+    "sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a"
+  },
+  "source_digest": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
+  "sources": {
+    "README.md": {
+      "sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef cyclicSquarePowerSum {m : ℕ} (p : Equiv.Perm (Fin (m + 1))) : ℕ :=\n  ∑ i, ((p i).val + 1) ^ ((p (i + 1)).val + 1)\n\ndef cyclicSquareCandidate {m : ℕ} (p : Equiv.Perm (Fin (m + 1))) : Prop :=\n  p (Fin.last m) = Fin.last m ∧ ∃ root : ℕ, cyclicSquarePowerSum p = root ^ 2\n\nnoncomputable def cyclicSquareCount (m : ℕ) : ℕ :=\n  Nat.card {p : Equiv.Perm (Fin (m + 1)) // cyclicSquareCandidate p}\n\ndef wishpool_target_prop : Prop :=\n  ∀ m : ℕ, 3 ≤ m → 0 < cyclicSquareCount m\n",
+    "state": "preparing",
+    "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376"
+  },
+  "target_id": "proposition"
+}
