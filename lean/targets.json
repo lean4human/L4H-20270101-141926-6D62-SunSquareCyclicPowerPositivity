@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-141926-6D62-SunSquareCyclicPowerPositivity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f67c61abaae03093d1cd8691916ba7704503a6a629fecc90746466b0fa8c1376",
+      "source": {
+        "revision": "0c10667b45c7ef38c39c851f91bb7583ba3e0c52",
+        "path": "README.md",
+        "sha256": "b650238aff853ba231884f2a79e7f260059c8ec1c251e10500ea07a3b8189b8a",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A342965, revision thirty three, lines three and four, defining condition and positivity conjecture.",
+        "prior_credit": "Zhi-Wei Sun defined the sequence and posed the conjecture in 2021. Jinyuan Wang contributed the PARI program and the values at lengths eleven through thirteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 2$, consider permutations $\\tau$ of $\\{1,\\ldots,n\\}$ with $\\tau(n)=n$. Set $\\tau(n+1)=\\tau(1)$ and write $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$. Let $a(n)$ count those permutations for which $S(\\tau)$ is a perfect square. Count different ordered permutations separately.\n\nIs $a(n)>0$ for every integer $n>3$?",
+          "title": "Square cyclic power sums of permutations",
+          "value": "Find a square-sum permutation at every length from four onward, or give a length at which none exists."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，考虑集合 $\\{1,\\ldots,n\\}$ 中满足 $\\tau(n)=n$ 的排列 $\\tau$。令 $\\tau(n+1)=\\tau(1)$，记 $S(\\tau)=\\sum_{i=1}^n \\tau(i)^{\\tau(i+1)}$。以 $a(n)$ 表示使 $S(\\tau)$ 成为完全平方数的排列个数。不同的有序排列分别计数。\n\n对每个整数 $n>3$，是否都有 $a(n)>0$？",
+          "title": "排列的循环幂和能否总是取到平方数",
+          "value": "对每个不小于四的长度构造循环幂和为平方数的排列，或给出不存在此排列的长度。"
+        }
+      }
+    }
+  }
 }
